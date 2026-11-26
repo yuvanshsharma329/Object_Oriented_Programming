@@ -1,0 +1,10 @@
+We use operator overloading by tow methods forst one ismumber function and other is friend function
+
+MEMBER function
+
+1.Use no argument(obj) for a unary operator
+2. Uses one arg for binary.
+
+Friend function()
+USe ine for unaery
+uses two for binary;
